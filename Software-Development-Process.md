@@ -1,6 +1,7 @@
 ## CodeBoard Development Planning
 
-### Link to Development Planning Table
+### Track Sprints, Features, Milestones, and Issues
+- Link to Development Planning Table
 
 | Week  | Issues | Objective | Details | Status :x: :heavy_minus_sign: :heavy_check_mark: |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
